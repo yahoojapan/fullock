@@ -1,3 +1,9 @@
+fullock (1.0.73) unstable; urgency=low
+
+  * Added benchmark gem to fix package_cloud publish on Alpine 3.25 - #146
+
+ -- Takeshi Nakatani <ggtakec@gmail.com>  Mon, 21 Dec 2026 10:46:19 +0900
+
 fullock (1.0.72) unstable; urgency=low
 
   * Changed support OSes and CI configuration - #144
